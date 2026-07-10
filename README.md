@@ -1,6 +1,6 @@
 ### Logic
 
-# How to Run
+### How to Run
 🚀  [Посмотреть проект вживую (Live Demo)](https://5555nika.github.io/Calculator/) 
 
 - **Event Delegation**: Clicks on buttons are handled by a single listener on the container.
