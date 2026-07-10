@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Настройки темной темы через переменные */
+:root {
+    --bg:#000;
+    --orange:#ff9501;
+    --grey:#a6a6a6;
+    --white:#fdfdfd;
+
+}
+body {
+    width: 100%;
+    min-height: 100vh;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calc {
+    width: 25rem;
+    padding: 2rem 1.6rem;
+    border-radius: 1rem;
+    background: var(--bg);
+    color: var(--white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .6);
+}
+
+.calc-screen {
+    width: 100%;
+    padding: 2rem;
+    display: grid;
+    justify-items: end;
+    align-items: end;
+    margin-bottom: 2rem;
+}
+p {
+    text-align: right;
+    font-size: 2rem;
+}
+.buttons {
+    display: grid;
+    grid-template-areas: 
+    "as plus-minus percent division" 
+    "seven eight nine myltiply" 
+    "four five six minus" 
+    "one two three plus"  
+    "zero zero dot equal";
+    gap: .7rem;
+    justify-items: center;
+}
+.btn {
+    width: 4rem;
+    height: 4rem;
+    font-size: 1.6rem;
+    border-radius: 50%;
+    background-color: #333;
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn:hover{
+    filter: brightness(120%);
+}
+.btn:active{
+    filter: brightness(90%);
+}
+.zero{
+    grid-area: zero;
+    width: 100%;
+    border-radius: 34px;
+}
+
+.bg-gray {
+    background-color: var(--grey);
+}
+.bg-orange {
+    background-color: var(--orange);
+}
+
